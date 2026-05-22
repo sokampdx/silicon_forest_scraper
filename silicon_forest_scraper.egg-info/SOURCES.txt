@@ -1,0 +1,10 @@
+dev-requirements.txt
+pyproject.toml
+silicon_forest_scraper/__init__.py
+silicon_forest_scraper/__main__.py
+silicon_forest_scraper.egg-info/PKG-INFO
+silicon_forest_scraper.egg-info/SOURCES.txt
+silicon_forest_scraper.egg-info/dependency_links.txt
+silicon_forest_scraper.egg-info/requires.txt
+silicon_forest_scraper.egg-info/top_level.txt
+tests/test_silicon_forest_scraper.py
